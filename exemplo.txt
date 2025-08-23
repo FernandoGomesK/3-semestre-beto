@@ -1,0 +1,4 @@
+Primeira Linha do arquivo 
+Segunda linha com acentos: á é í ó ú 
+Terceira linha: 123 
+última linha, com acéntos 
